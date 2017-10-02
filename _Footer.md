@@ -1,1 +1,1 @@
-The above implementation description has been constructed when it was first released on 8th February,2012 at LKML, therefore Linux version referred is older than current versions.
+The above implementation description has been constructed when it was first released on 8th February,2012 at LKML, therefore Linux version referred in this document is older than current versions.
